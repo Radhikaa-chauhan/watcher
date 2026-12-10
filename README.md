@@ -67,3 +67,7 @@ See `.env.example` for all required variables.
 - Service-to-service communication only via Redis Streams
 - No internal ports exposed externally
 - TLS via reverse proxy in production
+
+## Contributore
+Radhika Chuhan
+Mohd Saad Siddiqui
